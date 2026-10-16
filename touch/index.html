@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How a touch becomes a coordinate — Fig 1</title>
+  <meta name="description" content="A robot fingertip rides an XY gantry over a capacitive film while a controller scans a 10×7 ITO grid at 122 Hz and a picofarad meter watches one node dip under the finger.">
+  <meta property="og:title" content="How a touch becomes a coordinate">
+  <meta property="og:description" content="An interactive isometric figure of a capacitive touch system, scanned and measured live.">
+  <meta property="og:image" content="/shots/touch-dark.png">
+  <meta name="theme-color" content="#101014">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%236ea8ff'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="nav">
+    <a class="home" href="/">Touch &amp; e-ink</a>
+    <a href="/touch/">Touch panel</a>
+    <a href="/eink/">E-ink page</a>
+    <span class="tag">fig 1</span>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="fig-tag">Fig 1 · touch panel</p>
+      <h1>How a touch becomes a coordinate</h1>
+      <p>A grounded fingertip rides an XY gantry over a capacitive film. Below, a controller scans a 10×7 electrode grid at 122 Hz while a picofarad meter watches one node dip when the finger arrives. The machine draws the whole path from fingertip pressure to a coordinate that software can use.</p>
+    </section>
+    <div id="figure"></div>
+    <section class="prose">
+      <h2>The idea in one line</h2>
+      <p>The finger is a grounded conductor. Wherever it lands, it steals a little charge from the film above the nearest electrode node, and that node's capacitance dips by fractions of a picofarad. The controller measures every node at 122 Hz, finds the dip, and interpolates its position to a coordinate.</p>
+      <h2>What the machine shows</h2>
+      <ul>
+        <li><b>The gantry and fingertip</b> ride over the film: tap anywhere on the film and the finger travels there.</li>
+        <li><b>The ITO grid</b> is the honest 10×7 electrode mesh drawn inside the panel; the swept column lights as the scan runs.</li>
+        <li><b>The pF meter</b> holds one node's live readout; click it and it runs a self-calibration sweep with no finger present.</li>
+        <li><b>The controller board</b> reports the coordinate it computed, and the readout under the figure repeats it in plain words.</li>
+      </ul>
+      <h2>Walk through it</h2>
+      <p>Keys <b>1–4</b> step the story: follow me through the film, watch the grid scan, watch one node dip, and see the coordinate appear on the board. <b>Space</b> taps the film. Each step swaps a plain-language line and a precise line under the figure. An idle tour loops until you touch anything, and everything holds still under reduced-motion.</p>
+      <h2>Take it with you</h2>
+      <p>This figure is also a single self-contained HTML file: no dependencies, works offline, opens anywhere. The two chips below the figure hand you the dark and paper versions.</p>
+    </section>
+  </main>
+  <script type="module" src="/src/touch-main.tsx"></script>
+</body>
+</html>

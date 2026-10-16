@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why an e-ink picture stays without power — Fig 2</title>
+  <meta name="description" content="A controller board drives a 7-segment e-ink clock while a cut corner exposes the stack — glass, microcapsule ink layer, pixel-electrode backplane — with live pigment beads you can shake.">
+  <meta property="og:title" content="Why an e-ink picture stays without power">
+  <meta property="og:description" content="An interactive figure of an e-ink display: pigment beads, partial updates, the full-refresh flash, and persistence with no power.">
+  <meta property="og:image" content="/shots/eink-dark.png">
+  <meta name="theme-color" content="#101014">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%236ea8ff'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="nav">
+    <a class="home" href="/">Touch &amp; e-ink</a>
+    <a href="/touch/">Touch panel</a>
+    <a href="/eink/">E-ink page</a>
+    <span class="tag">fig 2</span>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="fig-tag">Fig 2 · e-ink page</p>
+      <h1>Why an e-ink picture stays without power</h1>
+      <p>A control box drives a 7-segment e-ink clock reading 07:45. A cut corner opens the panel so you can see the stack — glass, a layer of microcapsules, and the pixel-electrode backplane — with real pigment beads sorting themselves inside each capsule.</p>
+    </section>
+    <div id="figure"></div>
+    <section class="prose">
+      <h2>The idea in one line</h2>
+      <p>Each pixel is a capsule holding charged pigment: dark beads and light beads. Electrodes push them to one side or the other, and once they come to rest they stay there on their own. The image is not projected; it is a physical arrangement of beads, so it costs nothing to keep.</p>
+      <h2>What the machine shows</h2>
+      <ul>
+        <li><b>The stack</b> sits under the cut corner: glass, microcapsule ink layer, pixel electrodes. Click any capsule and its beads shake and resettle.</li>
+        <li><b>Partial update</b> repaints only the segments that change, and the beads travel just far enough.</li>
+        <li><b>Full refresh</b> is what real panels do after several partials: press the round button (or Enter) and the frame blacks out, then rebuilds, with the characteristic flash.</li>
+        <li><b>The rocker switch</b> cuts power; the clock keeps showing 07:45, which is the whole idea.</li>
+      </ul>
+      <h2>Hand-paint it</h2>
+      <p>Click any segment to paint it yourself and watch the beads underneath comply. Keys <b>1–4</b> walk the story steps, <b>Space</b> runs a partial update, and <b>Enter</b> does the full refresh. An idle tour shows both refreshes until you touch something, and the figure holds still under reduced-motion.</p>
+      <h2>Take it with you</h2>
+      <p>The figure is a single self-contained HTML file, dark or paper themed — the chips below the figure hand them over.</p>
+    </section>
+  </main>
+  <script type="module" src="/src/eink-main.tsx"></script>
+</body>
+</html>
